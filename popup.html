@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Clipboard Manager</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h2>Smart Clipboard</h2>
+            <p>Your clipboard history</p>
+        </div>
+        <span class="header-icon">📋</span>
+    </header>
+
+    <main>
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search clipboard history..."
+            autocomplete="off"
+        >
+
+        <div class="stats">
+            <span id="totalCount">0 items</span>
+            <span id="pinnedCount">0 pinned</span>
+        </div>
+
+        <div id="clipboardList" class="clipboard-list"></div>
+
+        <div id="emptyMessage" class="empty-message">
+            Your clipboard history is empty.
+            <br>
+            Copy some text on a webpage to get started.
+        </div>
+
+        <footer>
+            <button id="clearButton" class="clear-button">
+                Clear unpinned history
+            </button>
+        </footer>
+
+        <div id="statusMessage" class="status-message"></div>
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+</html>
